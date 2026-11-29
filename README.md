@@ -149,7 +149,7 @@ Small or negative permutation-importance values can indicate that a feature adds
 
 ```text
 diabetes-analysis/
-├── main(20261129-194511).ipynb
+├── main.ipynb
 ├── diabetes.csv
 └── README.md
 ```
